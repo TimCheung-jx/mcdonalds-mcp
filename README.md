@@ -1,7 +1,8 @@
 # 🍟 麦当劳 MCP 技能 / McDonald's MCP Skill
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](LICENSE)
 [![OpenClaw Skill](https://img.shields.io/badge/OpenClaw-Skill-blue.svg)](https://openclaw.ai)
+![MCP](https://img.shields.io/badge/Protocol-MCP-purple.svg)
 
 > 通过 MCP (Model Context Protocol) 连接麦当劳中国官方服务，让 AI 帮你点麦当劳！
 > Connect to McDonald's China official service via MCP, let AI order McDonald's for you!
